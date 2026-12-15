@@ -25,7 +25,7 @@
    pip install -r requirements.txt
    python3 osekkai_server.py
    ```
-3. M5の左ボタン → 「話す」を押して話しかける。Macのブラウザで http://localhost:5055/ を開くと履歴が見られる
+
 
 ## プライバシー
 録音と記録は、実行したMacの `data` フォルダにだけ保存されます（このリポジトリには含みません）。
