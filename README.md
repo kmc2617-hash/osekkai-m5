@@ -12,6 +12,9 @@
 
 ※ いまの返事は、言葉の一覧で分けて決めたセリフです。AIによる返事は今後の予定です。
 
+## アプリURL
+https://osekkai-care-compass.lovable.app
+
 ## 構成
 - `m5_sketch/` ... M5Stack Core2のプログラム（Arduino IDE）
 - `mac_server/` ... Mac用のサーバー（Python）とアプリ画面（HTML）
